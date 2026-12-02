@@ -1,0 +1,1067 @@
+{
+  "name": "Albania",
+  "slug": "albania",
+  "iso2": "AL",
+  "accent": "#E41E20",
+  "capital": "Tirana",
+  "officialName": "Republic of Albania",
+  "tagline": "Tirana files on e-Albania, from the NID card to Diella's artificial-intelligence desk",
+  "population": "~2.4 million (2025 estimate)",
+  "departmentsOnline": 16,
+  "languages": [
+    "Albanian"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "e-Albania and the NID card are the actual keys to a Tirana file",
+    "Diella is named as the virtual artificial-intelligence minister, not a generic digital office",
+    "Counties from Kukës to Vlorë are the real map, with bashki underneath"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-social-welfare",
+    "ministry-of-education",
+    "ministry-of-finance",
+    "ministry-of-internal-affairs",
+    "ministry-for-europe-and-foreign-affairs",
+    "ministry-of-justice"
+  ],
+  "nationalFocus": "e-Albania filings, the NID card, Matura, QSUT, and Diella's artificial-intelligence desk in Tirana.",
+  "geo": {
+    "levels": [
+      "County",
+      "Municipality",
+      "Administrative unit"
+    ],
+    "regions": [
+      {
+        "name": "Berat",
+        "districts": [
+          {
+            "name": "Berat",
+            "areas": [
+              "Mangalem",
+              "Gorica"
+            ]
+          },
+          {
+            "name": "Kuçovë",
+            "areas": [
+              "Kuçovë",
+              "Perondi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dibër",
+        "districts": [
+          {
+            "name": "Dibër",
+            "areas": [
+              "Peshkopi",
+              "Tomin"
+            ]
+          },
+          {
+            "name": "Bulqizë",
+            "areas": [
+              "Bulqizë",
+              "Shupenzë"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Durrës",
+        "districts": [
+          {
+            "name": "Durrës",
+            "areas": [
+              "Durrës",
+              "Sukth"
+            ]
+          },
+          {
+            "name": "Krujë",
+            "areas": [
+              "Krujë",
+              "Fushë-Krujë"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Elbasan",
+        "districts": [
+          {
+            "name": "Elbasan",
+            "areas": [
+              "Elbasan",
+              "Bradashesh"
+            ]
+          },
+          {
+            "name": "Librazhd",
+            "areas": [
+              "Librazhd",
+              "Qendër"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fier",
+        "districts": [
+          {
+            "name": "Fier",
+            "areas": [
+              "Fier",
+              "Patos"
+            ]
+          },
+          {
+            "name": "Lushnjë",
+            "areas": [
+              "Lushnjë",
+              "Divjakë"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gjirokastër",
+        "districts": [
+          {
+            "name": "Gjirokastër",
+            "areas": [
+              "Gjirokastër",
+              "Lazarat"
+            ]
+          },
+          {
+            "name": "Përmet",
+            "areas": [
+              "Përmet",
+              "Këlcyrë"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Korçë",
+        "districts": [
+          {
+            "name": "Korçë",
+            "areas": [
+              "Korçë",
+              "Maliq"
+            ]
+          },
+          {
+            "name": "Pogradec",
+            "areas": [
+              "Pogradec",
+              "Buçimas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kukës",
+        "districts": [
+          {
+            "name": "Kukës",
+            "areas": [
+              "Kukës",
+              "Bicaj"
+            ]
+          },
+          {
+            "name": "Tropojë",
+            "areas": [
+              "Bajram Curri",
+              "Tropojë"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lezhë",
+        "districts": [
+          {
+            "name": "Lezhë",
+            "areas": [
+              "Lezhë",
+              "Shëngjin"
+            ]
+          },
+          {
+            "name": "Kurbin",
+            "areas": [
+              "Laç",
+              "Mamurras"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shkodër",
+        "districts": [
+          {
+            "name": "Shkodër",
+            "areas": [
+              "Shkodër",
+              "Bushat"
+            ]
+          },
+          {
+            "name": "Malësi e Madhe",
+            "areas": [
+              "Koplik",
+              "Gruemirë"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tirana",
+        "districts": [
+          {
+            "name": "Tiranë",
+            "areas": [
+              "Tirana 1",
+              "Kashar"
+            ]
+          },
+          {
+            "name": "Kavajë",
+            "areas": [
+              "Kavajë",
+              "Golem"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vlorë",
+        "districts": [
+          {
+            "name": "Vlorë",
+            "areas": [
+              "Vlorë",
+              "Orikum"
+            ]
+          },
+          {
+            "name": "Sarandë",
+            "areas": [
+              "Sarandë",
+              "Ksamil"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister leads the Council of Ministers, which answers to the Assembly.",
+  "executive": "Verified 2 December 2026: President Bajram Begaj; Prime Minister Edi Rama leads the Rama IV cabinet. The Ministry of State for Local Government was folded into Internal Affairs in September 2026, and a Ministry of Public Administration was created on 23 October 2026. Diella is the virtual minister for artificial intelligence.",
+  "repoDescription": "Albania citizen desk for the Rama IV cabinet in Tirana: e-Albania, the NID card, QSUT, and Diella at the artificial-intelligence ministry. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rama_IV_Government",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-social-welfare",
+      "name": "Ministry of Health and Social Welfare",
+      "description": "The Ministry of Health and Social Welfare in Tirana runs QSUT, the Mother Teresa University Hospital Centre, and the public health insurance desk residents open on e-Albania.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "QSUT referral",
+          "description": "QSUT referral is filed with Ministry of Health and Social Welfare. The Ministry of Health and Social Welfare in Tirana runs QSUT, the Mother Teresa University Hospital Centre, and the public health insurance desk residents open on e-Albania."
+        },
+        {
+          "name": "Health insurance card on e-Albania",
+          "description": "Health insurance card on e-Albania is filed with Ministry of Health and Social Welfare. The Ministry of Health and Social Welfare in Tirana runs QSUT, the Mother Teresa University Hospital Centre, and the public health insurance desk residents open on e-Albania."
+        },
+        {
+          "name": "Reimbursable medicine list query",
+          "description": "Reimbursable medicine list query is filed with Ministry of Health and Social Welfare. The Ministry of Health and Social Welfare in Tirana runs QSUT, the Mother Teresa University Hospital Centre, and the public health insurance desk residents open on e-Albania."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the QSUT referral file, so Ministry of Health and Social Welfare sends the applicant back.",
+        "Health insurance card on e-Albania slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Reimbursable medicine list query was issued without the stamp Ministry of Health and Social Welfare requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Health and Social Welfare will not open a QSUT referral file from a phone photo alone.",
+        "Keep the stamped receipt for Health insurance card on e-Albania with the NID identity card until Ministry of Health and Social Welfare marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File QSUT referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for QSUT referral",
+              "body": "The Ministry of Health and Social Welfare in Tirana runs QSUT, the Mother Teresa University Hospital Centre, and the public health insurance desk residents open on e-Albania. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the QSUT referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the QSUT referral receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "The Ministry of Education in Tirana runs the Matura shtetërore school-leaving exam and public school enrolment. Sports now sit with tourism and culture, not here.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Matura shtetërore registration",
+          "description": "Matura shtetërore registration is filed with Ministry of Education. The Ministry of Education in Tirana runs the Matura shtetërore school-leaving exam and public school enrolment. Sports now sit with tourism and culture, not here."
+        },
+        {
+          "name": "Public school enrolment on e-Albania",
+          "description": "Public school enrolment on e-Albania is filed with Ministry of Education. The Ministry of Education in Tirana runs the Matura shtetërore school-leaving exam and public school enrolment. Sports now sit with tourism and culture, not here."
+        },
+        {
+          "name": "Teacher portal certificate",
+          "description": "Teacher portal certificate is filed with Ministry of Education. The Ministry of Education in Tirana runs the Matura shtetërore school-leaving exam and public school enrolment. Sports now sit with tourism and culture, not here."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Matura shtetërore registration file, so Ministry of Education sends the applicant back.",
+        "Public school enrolment on e-Albania slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher portal certificate was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Education will not open a Matura shtetërore registration file from a phone photo alone.",
+        "Keep the stamped receipt for Public school enrolment on e-Albania with the NID identity card until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matura shtetërore registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Matura shtetërore registration",
+              "body": "The Ministry of Education in Tirana runs the Matura shtetërore school-leaving exam and public school enrolment. Sports now sit with tourism and culture, not here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Matura shtetërore registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Matura shtetërore registration receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "The Ministry of Finance works with the General Directorate of Taxes and the General Directorate of Customs. Businesses file VAT and payroll taxes against the NIPT number.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "NIPT tax certificate",
+          "description": "NIPT tax certificate is filed with Ministry of Finance. The Ministry of Finance works with the General Directorate of Taxes and the General Directorate of Customs. Businesses file VAT and payroll taxes against the NIPT number."
+        },
+        {
+          "name": "VAT return on e-filing",
+          "description": "VAT return on e-filing is filed with Ministry of Finance. The Ministry of Finance works with the General Directorate of Taxes and the General Directorate of Customs. Businesses file VAT and payroll taxes against the NIPT number."
+        },
+        {
+          "name": "Customs single window declaration",
+          "description": "Customs single window declaration is filed with Ministry of Finance. The Ministry of Finance works with the General Directorate of Taxes and the General Directorate of Customs. Businesses file VAT and payroll taxes against the NIPT number."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the NIPT tax certificate file, so Ministry of Finance sends the applicant back.",
+        "VAT return on e-filing slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs single window declaration was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Finance will not open a NIPT tax certificate file from a phone photo alone.",
+        "Keep the stamped receipt for VAT return on e-filing with the NID identity card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NIPT tax certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NIPT tax certificate",
+              "body": "The Ministry of Finance works with the General Directorate of Taxes and the General Directorate of Customs. Businesses file VAT and payroll taxes against the NIPT number. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the NIPT tax certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NIPT tax certificate receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "description": "The Ministry of Internal Affairs issues the NID identity card and passports and, since September 2026, also the local-government files that lost their own minister.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "NID identity card",
+          "description": "NID identity card is filed with Ministry of Internal Affairs. The Ministry of Internal Affairs issues the NID identity card and passports and, since September 2026, also the local-government files that lost their own minister."
+        },
+        {
+          "name": "Biometric passport file",
+          "description": "Biometric passport file is filed with Ministry of Internal Affairs. The Ministry of Internal Affairs issues the NID identity card and passports and, since September 2026, also the local-government files that lost their own minister."
+        },
+        {
+          "name": "Civil status extract",
+          "description": "Civil status extract is filed with Ministry of Internal Affairs. The Ministry of Internal Affairs issues the NID identity card and passports and, since September 2026, also the local-government files that lost their own minister."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the NID identity card file, so Ministry of Internal Affairs sends the applicant back.",
+        "Biometric passport file slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Civil status extract was issued without the stamp Ministry of Internal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Internal Affairs will not open a NID identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Biometric passport file with the NID identity card until Ministry of Internal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NID identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NID identity card",
+              "body": "The Ministry of Internal Affairs issues the NID identity card and passports and, since September 2026, also the local-government files that lost their own minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the NID identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NID identity card receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-for-europe-and-foreign-affairs",
+      "name": "Ministry for Europe and Foreign Affairs",
+      "description": "The Ministry for Europe and Foreign Affairs handles consular papers and the EU file that the chief negotiator then takes to Brussels.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular attestation",
+          "description": "Consular attestation is filed with Ministry for Europe and Foreign Affairs. The Ministry for Europe and Foreign Affairs handles consular papers and the EU file that the chief negotiator then takes to Brussels."
+        },
+        {
+          "name": "Apostille request",
+          "description": "Apostille request is filed with Ministry for Europe and Foreign Affairs. The Ministry for Europe and Foreign Affairs handles consular papers and the EU file that the chief negotiator then takes to Brussels."
+        },
+        {
+          "name": "EU negotiation document receipt",
+          "description": "EU negotiation document receipt is filed with Ministry for Europe and Foreign Affairs. The Ministry for Europe and Foreign Affairs handles consular papers and the EU file that the chief negotiator then takes to Brussels."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Consular attestation file, so Ministry for Europe and Foreign Affairs sends the applicant back.",
+        "Apostille request slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for EU negotiation document receipt was issued without the stamp Ministry for Europe and Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry for Europe and Foreign Affairs will not open a Consular attestation file from a phone photo alone.",
+        "Keep the stamped receipt for Apostille request with the NID identity card until Ministry for Europe and Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular attestation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular attestation",
+              "body": "The Ministry for Europe and Foreign Affairs handles consular papers and the EU file that the chief negotiator then takes to Brussels. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Consular attestation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular attestation receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "The Ministry of Justice oversees notaries, the bailiff service, and criminal-record extracts that other desks demand before a licence.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Judicial certificate",
+          "description": "Judicial certificate is filed with Ministry of Justice. The Ministry of Justice oversees notaries, the bailiff service, and criminal-record extracts that other desks demand before a licence."
+        },
+        {
+          "name": "Notary act copy",
+          "description": "Notary act copy is filed with Ministry of Justice. The Ministry of Justice oversees notaries, the bailiff service, and criminal-record extracts that other desks demand before a licence."
+        },
+        {
+          "name": "Bailiff case status",
+          "description": "Bailiff case status is filed with Ministry of Justice. The Ministry of Justice oversees notaries, the bailiff service, and criminal-record extracts that other desks demand before a licence."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Judicial certificate file, so Ministry of Justice sends the applicant back.",
+        "Notary act copy slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Bailiff case status was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Justice will not open a Judicial certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Notary act copy with the NID identity card until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Judicial certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Judicial certificate",
+              "body": "The Ministry of Justice oversees notaries, the bailiff service, and criminal-record extracts that other desks demand before a licence. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Judicial certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Judicial certificate receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-infrastructure-and-energy",
+      "name": "Ministry of Infrastructure and Energy",
+      "description": "The Ministry of Infrastructure and Energy covers roads, OSHEE electricity distribution questions, and the water utilities that still answer to Tirana.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "OSHEE electricity contract",
+          "description": "OSHEE electricity contract is filed with Ministry of Infrastructure and Energy. The Ministry of Infrastructure and Energy covers roads, OSHEE electricity distribution questions, and the water utilities that still answer to Tirana."
+        },
+        {
+          "name": "National road permit",
+          "description": "National road permit is filed with Ministry of Infrastructure and Energy. The Ministry of Infrastructure and Energy covers roads, OSHEE electricity distribution questions, and the water utilities that still answer to Tirana."
+        },
+        {
+          "name": "Water utility connection file",
+          "description": "Water utility connection file is filed with Ministry of Infrastructure and Energy. The Ministry of Infrastructure and Energy covers roads, OSHEE electricity distribution questions, and the water utilities that still answer to Tirana."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the OSHEE electricity contract file, so Ministry of Infrastructure and Energy sends the applicant back.",
+        "National road permit slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Water utility connection file was issued without the stamp Ministry of Infrastructure and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Infrastructure and Energy will not open a OSHEE electricity contract file from a phone photo alone.",
+        "Keep the stamped receipt for National road permit with the NID identity card until Ministry of Infrastructure and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File OSHEE electricity contract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for OSHEE electricity contract",
+              "body": "The Ministry of Infrastructure and Energy covers roads, OSHEE electricity distribution questions, and the water utilities that still answer to Tirana. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the OSHEE electricity contract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the OSHEE electricity contract receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy-and-innovation",
+      "name": "Ministry of Economy and Innovation",
+      "description": "The Ministry of Economy and Innovation licenses businesses through the National Business Centre and the innovation schemes published on e-Albania.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "National Business Centre extract",
+          "description": "National Business Centre extract is filed with Ministry of Economy and Innovation. The Ministry of Economy and Innovation licenses businesses through the National Business Centre and the innovation schemes published on e-Albania."
+        },
+        {
+          "name": "Innovation grant file",
+          "description": "Innovation grant file is filed with Ministry of Economy and Innovation. The Ministry of Economy and Innovation licenses businesses through the National Business Centre and the innovation schemes published on e-Albania."
+        },
+        {
+          "name": "Strategic investment status",
+          "description": "Strategic investment status is filed with Ministry of Economy and Innovation. The Ministry of Economy and Innovation licenses businesses through the National Business Centre and the innovation schemes published on e-Albania."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the National Business Centre extract file, so Ministry of Economy and Innovation sends the applicant back.",
+        "Innovation grant file slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Strategic investment status was issued without the stamp Ministry of Economy and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Economy and Innovation will not open a National Business Centre extract file from a phone photo alone.",
+        "Keep the stamped receipt for Innovation grant file with the NID identity card until Ministry of Economy and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National Business Centre extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for National Business Centre extract",
+              "body": "The Ministry of Economy and Innovation licenses businesses through the National Business Centre and the innovation schemes published on e-Albania. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the National Business Centre extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the National Business Centre extract receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-rural-development",
+      "name": "Ministry of Agriculture and Rural Development",
+      "description": "The Ministry of Agriculture and Rural Development runs the farm register, veterinary movement papers, and the rural development schemes farmers file from the bashki.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farm register extract",
+          "description": "Farm register extract is filed with Ministry of Agriculture and Rural Development. The Ministry of Agriculture and Rural Development runs the farm register, veterinary movement papers, and the rural development schemes farmers file from the bashki."
+        },
+        {
+          "name": "Veterinary movement certificate",
+          "description": "Veterinary movement certificate is filed with Ministry of Agriculture and Rural Development. The Ministry of Agriculture and Rural Development runs the farm register, veterinary movement papers, and the rural development schemes farmers file from the bashki."
+        },
+        {
+          "name": "Rural grant application",
+          "description": "Rural grant application is filed with Ministry of Agriculture and Rural Development. The Ministry of Agriculture and Rural Development runs the farm register, veterinary movement papers, and the rural development schemes farmers file from the bashki."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Farm register extract file, so Ministry of Agriculture and Rural Development sends the applicant back.",
+        "Veterinary movement certificate slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rural grant application was issued without the stamp Ministry of Agriculture and Rural Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Agriculture and Rural Development will not open a Farm register extract file from a phone photo alone.",
+        "Keep the stamped receipt for Veterinary movement certificate with the NID identity card until Ministry of Agriculture and Rural Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm register extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farm register extract",
+              "body": "The Ministry of Agriculture and Rural Development runs the farm register, veterinary movement papers, and the rural development schemes farmers file from the bashki. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Farm register extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farm register extract receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism-culture-and-sports",
+      "name": "Ministry of Tourism, Culture and Sports",
+      "description": "Tourism, Culture and Sports licenses hotels and cultural monuments and took the sports portfolio when it left the education ministry.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Hotel classification file",
+          "description": "Hotel classification file is filed with Ministry of Tourism, Culture and Sports. Tourism, Culture and Sports licenses hotels and cultural monuments and took the sports portfolio when it left the education ministry."
+        },
+        {
+          "name": "Cultural monument permit",
+          "description": "Cultural monument permit is filed with Ministry of Tourism, Culture and Sports. Tourism, Culture and Sports licenses hotels and cultural monuments and took the sports portfolio when it left the education ministry."
+        },
+        {
+          "name": "Sports federation recognition",
+          "description": "Sports federation recognition is filed with Ministry of Tourism, Culture and Sports. Tourism, Culture and Sports licenses hotels and cultural monuments and took the sports portfolio when it left the education ministry."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Hotel classification file file, so Ministry of Tourism, Culture and Sports sends the applicant back.",
+        "Cultural monument permit slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sports federation recognition was issued without the stamp Ministry of Tourism, Culture and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Tourism, Culture and Sports will not open a Hotel classification file file from a phone photo alone.",
+        "Keep the stamped receipt for Cultural monument permit with the NID identity card until Ministry of Tourism, Culture and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel classification file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel classification file",
+              "body": "Tourism, Culture and Sports licenses hotels and cultural monuments and took the sports portfolio when it left the education ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Hotel classification file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel classification file receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment",
+      "name": "Ministry of Environment",
+      "description": "The Ministry of Environment issues environmental permits and protected-area papers for the Albanian coast and the inland parks.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Environment. The Ministry of Environment issues environmental permits and protected-area papers for the Albanian coast and the inland parks."
+        },
+        {
+          "name": "Protected area research pass",
+          "description": "Protected area research pass is filed with Ministry of Environment. The Ministry of Environment issues environmental permits and protected-area papers for the Albanian coast and the inland parks."
+        },
+        {
+          "name": "Waste operator licence",
+          "description": "Waste operator licence is filed with Ministry of Environment. The Ministry of Environment issues environmental permits and protected-area papers for the Albanian coast and the inland parks."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Environmental permit file, so Ministry of Environment sends the applicant back.",
+        "Protected area research pass slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Waste operator licence was issued without the stamp Ministry of Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Environment will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Protected area research pass with the NID identity card until Ministry of Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "The Ministry of Environment issues environmental permits and protected-area papers for the Albanian coast and the inland parks. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "The Ministry of Defence handles military service papers and the armed forces' civilian clearance letters. It is separate from Internal Affairs.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Ministry of Defence. The Ministry of Defence handles military service papers and the armed forces' civilian clearance letters. It is separate from Internal Affairs."
+        },
+        {
+          "name": "Defence civilian clearance",
+          "description": "Defence civilian clearance is filed with Ministry of Defence. The Ministry of Defence handles military service papers and the armed forces' civilian clearance letters. It is separate from Internal Affairs."
+        },
+        {
+          "name": "Veterans' status note",
+          "description": "Veterans' status note is filed with Ministry of Defence. The Ministry of Defence handles military service papers and the armed forces' civilian clearance letters. It is separate from Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Military service certificate file, so Ministry of Defence sends the applicant back.",
+        "Defence civilian clearance slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veterans' status note was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Defence will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence civilian clearance with the NID identity card until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "The Ministry of Defence handles military service papers and the armed forces' civilian clearance letters. It is separate from Internal Affairs. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-state-and-chief-negotiator",
+      "name": "Ministry of State and Chief Negotiator",
+      "description": "The chief negotiator's ministry is the EU accession desk. It is a minister of state, not a line ministry, and it is how Tirana tracks screening chapters.",
+      "icon": "Globe",
+      "accent": "#1E40AF",
+      "services": [
+        {
+          "name": "Chapter screening query",
+          "description": "Chapter screening query is filed with Ministry of State and Chief Negotiator. The chief negotiator's ministry is the EU accession desk. It is a minister of state, not a line ministry, and it is how Tirana tracks screening chapters."
+        },
+        {
+          "name": "Negotiating position receipt",
+          "description": "Negotiating position receipt is filed with Ministry of State and Chief Negotiator. The chief negotiator's ministry is the EU accession desk. It is a minister of state, not a line ministry, and it is how Tirana tracks screening chapters."
+        },
+        {
+          "name": "EU law transposition note",
+          "description": "EU law transposition note is filed with Ministry of State and Chief Negotiator. The chief negotiator's ministry is the EU accession desk. It is a minister of state, not a line ministry, and it is how Tirana tracks screening chapters."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Chapter screening query file, so Ministry of State and Chief Negotiator sends the applicant back.",
+        "Negotiating position receipt slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for EU law transposition note was issued without the stamp Ministry of State and Chief Negotiator requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of State and Chief Negotiator will not open a Chapter screening query file from a phone photo alone.",
+        "Keep the stamped receipt for Negotiating position receipt with the NID identity card until Ministry of State and Chief Negotiator marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Chapter screening query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Chapter screening query",
+              "body": "The chief negotiator's ministry is the EU accession desk. It is a minister of state, not a line ministry, and it is how Tirana tracks screening chapters. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Chapter screening query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Chapter screening query receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-state-for-relations-with-parliament",
+      "name": "Ministry of State for Relations with Parliament",
+      "description": "This minister of state moves government bills through the Assembly and logs questions deputies send back to line ministries.",
+      "icon": "Landmark",
+      "accent": "#312E81",
+      "services": [
+        {
+          "name": "Bill transmittal receipt",
+          "description": "Bill transmittal receipt is filed with Ministry of State for Relations with Parliament. This minister of state moves government bills through the Assembly and logs questions deputies send back to line ministries."
+        },
+        {
+          "name": "Deputy question routing",
+          "description": "Deputy question routing is filed with Ministry of State for Relations with Parliament. This minister of state moves government bills through the Assembly and logs questions deputies send back to line ministries."
+        },
+        {
+          "name": "Assembly calendar extract",
+          "description": "Assembly calendar extract is filed with Ministry of State for Relations with Parliament. This minister of state moves government bills through the Assembly and logs questions deputies send back to line ministries."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Bill transmittal receipt file, so Ministry of State for Relations with Parliament sends the applicant back.",
+        "Deputy question routing slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Assembly calendar extract was issued without the stamp Ministry of State for Relations with Parliament requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of State for Relations with Parliament will not open a Bill transmittal receipt file from a phone photo alone.",
+        "Keep the stamped receipt for Deputy question routing with the NID identity card until Ministry of State for Relations with Parliament marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bill transmittal receipt",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Bill transmittal receipt",
+              "body": "This minister of state moves government bills through the Assembly and logs questions deputies send back to line ministries. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Bill transmittal receipt form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Bill transmittal receipt receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-administration",
+      "name": "Ministry of Public Administration",
+      "description": "Created on 23 October 2026, this ministry succeeded the minister of state for public administration and anti-corruption. It is the civil-service and integrity desk.",
+      "icon": "Building2",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Civil service vacancy file",
+          "description": "Civil service vacancy file is filed with Ministry of Public Administration. Created on 23 October 2026, this ministry succeeded the minister of state for public administration and anti-corruption. It is the civil-service and integrity desk."
+        },
+        {
+          "name": "Asset declaration receipt",
+          "description": "Asset declaration receipt is filed with Ministry of Public Administration. Created on 23 October 2026, this ministry succeeded the minister of state for public administration and anti-corruption. It is the civil-service and integrity desk."
+        },
+        {
+          "name": "Anti-corruption complaint docket",
+          "description": "Anti-corruption complaint docket is filed with Ministry of Public Administration. Created on 23 October 2026, this ministry succeeded the minister of state for public administration and anti-corruption. It is the civil-service and integrity desk."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Civil service vacancy file file, so Ministry of Public Administration sends the applicant back.",
+        "Asset declaration receipt slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Anti-corruption complaint docket was issued without the stamp Ministry of Public Administration requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of Public Administration will not open a Civil service vacancy file file from a phone photo alone.",
+        "Keep the stamped receipt for Asset declaration receipt with the NID identity card until Ministry of Public Administration marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil service vacancy file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Civil service vacancy file",
+              "body": "Created on 23 October 2026, this ministry succeeded the minister of state for public administration and anti-corruption. It is the civil-service and integrity desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Civil service vacancy file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Civil service vacancy file receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-state-for-artificial-intelligence",
+      "name": "Ministry of State for Artificial Intelligence",
+      "description": "Diella, the virtual minister, is the public face of this desk. The prime minister exercises the mandate. Residents meet it as the artificial-intelligence layer on e-Albania, not as a human minister.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Diella service routing on e-Albania",
+          "description": "Diella service routing on e-Albania is filed with Ministry of State for Artificial Intelligence. Diella, the virtual minister, is the public face of this desk. The prime minister exercises the mandate. Residents meet it as the artificial-intelligence layer on e-Albania, not as a human minister."
+        },
+        {
+          "name": "AI decision explanation request",
+          "description": "AI decision explanation request is filed with Ministry of State for Artificial Intelligence. Diella, the virtual minister, is the public face of this desk. The prime minister exercises the mandate. Residents meet it as the artificial-intelligence layer on e-Albania, not as a human minister."
+        },
+        {
+          "name": "Automated filing error review",
+          "description": "Automated filing error review is filed with Ministry of State for Artificial Intelligence. Diella, the virtual minister, is the public face of this desk. The prime minister exercises the mandate. Residents meet it as the artificial-intelligence layer on e-Albania, not as a human minister."
+        }
+      ],
+      "commonIssues": [
+        "The NID identity card spelling does not match the Diella service routing on e-Albania file, so Ministry of State for Artificial Intelligence sends the applicant back.",
+        "AI decision explanation request slots in Tirana fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Automated filing error review was issued without the stamp Ministry of State for Artificial Intelligence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original NID identity card. Ministry of State for Artificial Intelligence will not open a Diella service routing on e-Albania file from a phone photo alone.",
+        "Keep the stamped receipt for AI decision explanation request with the NID identity card until Ministry of State for Artificial Intelligence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Diella service routing on e-Albania",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Diella service routing on e-Albania",
+              "body": "Diella, the virtual minister, is the public face of this desk. The prime minister exercises the mandate. Residents meet it as the artificial-intelligence layer on e-Albania, not as a human minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the NID identity card to the form",
+              "body": "The name and number on the NID identity card must match the Diella service routing on e-Albania form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Diella service routing on e-Albania receipt before you leave Tirana. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
